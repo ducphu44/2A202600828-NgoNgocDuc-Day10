@@ -1,0 +1,686 @@
+[
+  {
+    "id": "q000",
+    "question_type": "summary",
+    "question": "What is the main topic or contribution of the paper titled 'Operationalizing Reliability Gaps in Large Language Models: A Semi-Systematic Evidence Map of Reasoning, Factuality, Evaluation, and Retrieval-Augmented Generation'?",
+    "ground_truth": "Abstract Large language models (LLMs) increasingly support reasoning, question answering, decision support, and retrieval-augmented knowledge work. High benchmark performance, however, does not by itself establish reliability under realistic deployment conditions. This article treats LLM reliability as a pipeline-level evaluation construct rather than a single capability score. Using a semi-systematic evidence-map design, it synthesizes 77 studies selected from a broader OpenAlex audit trail of 1,010 candidate records. The review focuses on four linked dimensions: reasoning faithfulness, factu",
+    "ground_truth_doc_ids": [
+      "10.21203/rs.3.rs-9882260/v1"
+    ],
+    "answer": "",
+    "retrieved_doc_ids": [
+      "10.20944/preprints202602.0996.v1",
+      "10.55041/isjem07213",
+      "10.55041/isjem07213",
+      "10.4018/979-8-3373-5017-2.ch003"
+    ],
+    "retrieved_contexts": [
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: ",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: "
+    ],
+    "retrieval_hit": false,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 4,
+      "correct": true,
+      "reasoning": "The model answer captures the main contributions of the paper by discussing the evaluation of LLM reliability as a pipeline-level construct and mentioning the focus on reasoning, factuality, and the evidence map design. However, it is incomplete as it does not fully elaborate on the four linked dimensions or the number of studies synthesized."
+    }
+  },
+  {
+    "id": "q001",
+    "question_type": "authors",
+    "question": "Who are the authors of the paper 'Operationalizing Reliability Gaps in Large Language Models: A Semi-Systematic Evidence Map of Reasoning, Factuality, Evaluation, and Retrieval-Augmented Generation'?",
+    "ground_truth": "Kushal Budha; Nikesh Lagun",
+    "ground_truth_doc_ids": [
+      "10.21203/rs.3.rs-9882260/v1"
+    ],
+    "answer": "",
+    "retrieved_doc_ids": [
+      "10.20944/preprints202602.0996.v1",
+      "10.55041/isjem07213",
+      "10.55041/isjem07213",
+      "10.4018/979-8-3373-5017-2.ch003"
+    ],
+    "retrieved_contexts": [
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: ",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: "
+    ],
+    "retrieval_hit": false,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 5,
+      "correct": true,
+      "reasoning": "The model answer correctly identifies the authors of the paper as Kushal Budha and Nikesh Lagun, matching the reference answer."
+    }
+  },
+  {
+    "id": "q002",
+    "question_type": "date",
+    "question": "When was the paper 'Operationalizing Reliability Gaps in Large Language Models: A Semi-Systematic Evidence Map of Reasoning, Factuality, Evaluation, and Retrieval-Augmented Generation' published?",
+    "ground_truth": "2026-06-02",
+    "ground_truth_doc_ids": [
+      "10.21203/rs.3.rs-9882260/v1"
+    ],
+    "answer": "2026-02-12",
+    "retrieved_doc_ids": [
+      "10.20944/preprints202602.0996.v1",
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.55041/isjem07213",
+      "10.55041/isjem07213"
+    ],
+    "retrieved_contexts": [
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: "
+    ],
+    "retrieval_hit": false,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 1,
+      "correct": false,
+      "reasoning": "The model answer provides a date (2026-02-12) that is incorrect compared to the reference answer (2026-06-02). The model answer is not materially correct."
+    }
+  },
+  {
+    "id": "q003",
+    "question_type": "summary",
+    "question": "What is the main topic or contribution of the paper titled 'Hallucination in Large Language Models and Retrieval-Augmented Generation: Mechanisms, Mitigation, and Evaluation'?",
+    "ground_truth": "Large language models have demonstrated strong generative capability in question answering, dialogue, and other knowledge-intensive tasks. However, their outputs remain vulnerable to hallucination, including factual errors, unsupported claims, spurious citations, and distorted reasoning. Retrieval-augmented generation (RAG) has been proposed as a practical remedy because it supplements parametric knowledge with external evidence retrieved at inference time. Yet RAG does not guarantee truthfulness or attribution by default. Errors may arise during query formulation, document retrieval, evidence",
+    "ground_truth_doc_ids": [
+      "10.54254/2753-8818/2026.dl34055"
+    ],
+    "answer": "",
+    "retrieved_doc_ids": [
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.6028/nist.ir.8579a",
+      "10.20944/preprints202602.0996.v1",
+      "10.55041/isjem07213"
+    ],
+    "retrieved_contexts": [
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems\nAuthors: Megas Katerina\nPublished: 2026-01-01\nAbstract: ",
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: "
+    ],
+    "retrieval_hit": false,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 5,
+      "correct": true,
+      "reasoning": "The model answer accurately summarizes the main contributions of the paper, highlighting the issues of hallucination in large language models and the proposed solution of retrieval-augmented generation (RAG), while also noting the limitations of RAG."
+    }
+  },
+  {
+    "id": "q004",
+    "question_type": "authors",
+    "question": "Who are the authors of the paper 'Hallucination in Large Language Models and Retrieval-Augmented Generation: Mechanisms, Mitigation, and Evaluation'?",
+    "ground_truth": "Haopeng Yang",
+    "ground_truth_doc_ids": [
+      "10.54254/2753-8818/2026.dl34055"
+    ],
+    "answer": "",
+    "retrieved_doc_ids": [
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.6028/nist.ir.8579a",
+      "10.20944/preprints202602.0996.v1",
+      "10.55041/isjem07213"
+    ],
+    "retrieved_contexts": [
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems\nAuthors: Megas Katerina\nPublished: 2026-01-01\nAbstract: ",
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: "
+    ],
+    "retrieval_hit": false,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 1,
+      "correct": false,
+      "reasoning": "The model answer does not provide the complete list of authors for the paper, which is necessary to be considered materially correct. The reference answer only mentions one author, Haopeng Yang, but the model answer is empty."
+    }
+  },
+  {
+    "id": "q005",
+    "question_type": "date",
+    "question": "When was the paper 'Hallucination in Large Language Models and Retrieval-Augmented Generation: Mechanisms, Mitigation, and Evaluation' published?",
+    "ground_truth": "2026-06-01",
+    "ground_truth_doc_ids": [
+      "10.54254/2753-8818/2026.dl34055"
+    ],
+    "answer": "2026-01-01",
+    "retrieved_doc_ids": [
+      "10.6028/nist.ir.8579a",
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.20944/preprints202602.0996.v1",
+      "10.55041/isjem07213"
+    ],
+    "retrieved_contexts": [
+      "Title: Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems\nAuthors: Megas Katerina\nPublished: 2026-01-01\nAbstract: ",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: "
+    ],
+    "retrieval_hit": false,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 2,
+      "correct": false,
+      "reasoning": "The model answer is incorrect as it provides a date (2026-01-01) that is not the same as the reference answer (2026-06-01). The model answer is close but not materially correct."
+    }
+  },
+  {
+    "id": "q006",
+    "question_type": "summary",
+    "question": "What is the main topic or contribution of the paper titled 'Hybrid Graph Neural Network and Large Language Model Framework for Robust Knowledge Graph Question Answering via Retrieval-Augmented Generation'?",
+    "ground_truth": "Knowledge graphs (KGs) hold facts about the world as connected triples, and they have become a backbone for any system that needs to reason over linked information. The task of Knowledge Graph Question Answering (KGQA) is to map a natural-language question onto the right entity, or set of entities, somewhere inside such a graph. Two communities have been pulling at this problem from opposite ends. Large language models (LLMs) read a question fluently but tend to invent facts and stumble on multi-hop chains they cannot verify. Graph neural networks (GNNs), on the other side, are good at walking",
+    "ground_truth_doc_ids": [
+      "10.22214/ijraset.2026.82233"
+    ],
+    "answer": "Recent GraphRAG methods based on knowledge graphs (KGs) primarily rely on either under-reasoning or a structural path-level retriever, which prevents them from jointly capturing fine-grained semantic relevance and explicit multi-hop reasoning paths.",
+    "retrieved_doc_ids": [
+      "10.3390/app16052244",
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.2139/ssrn.6713979",
+      "10.55041/isjem07213"
+    ],
+    "retrieved_contexts": [
+      "Title: Hybrid Retrieval-Augmented Generation: Semantic and Structural Integration for Large Language Model Reasoning\nAuthors: Hyewon Lee; Sungsu Lim\nPublished: 2026-02-26\nAbstract: Recent GraphRAG methods based on knowledge graphs (KGs) primarily rely on either under-reasoning or a structural path-level retriever, which prevents them from jointly capturing fine-grained semantic relevance and explicit multi-hop reasoning paths. This separation often results in semantic mismatch\u2014where logical links are missing\u2014or structural over-constraint in reasoning\u2014 where rigid dependencies limit flexible reasoning\u2014thereby degrading both answer accuracy and the reliability of evidence in complex KGQA tasks. To address these issues, we propose HybRAG, a hybrid retrieval framework that synergistically integrates a semantic node-level retriever and structural path-level retriever. HybRAG constructs a hybrid subgraph that jointly reflects the semantic proximity of entities and the relational structures encoded in the KG. Furthermore, we incorporate retrieval-augmented fine-tuning, which enables the model to internalize advanced reasoning strategies for interpreting disparate semantic and structural signals, rather than merely memorizing domain facts. Through extensive experiments on the WebQSP and CWQ benchmarks, we demonstrate that HybRAG effectively bridges the gap between LLM-centric semantic approaches and GNN-centric structural approaches, outperforming single-retriever baselines. Our findings, including detailed sensitivity and ablation analyses, provide empirical evidence that the systematic alignment of semantic and structural signals is essential for ensuring the reasoning reliability and scalability of next-generation GraphRAG systems.",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: A Survey of Agentic GraphRAG: From Retrieval-augmented Generation to Graph-native Agents\nAuthors: Zihan Chen; Lei Zheng; Di Zhu\nPublished: 2026-01-01\nAbstract: &lt;div&gt; This survey provides a comprehensive analysis of Agentic GraphRAG, an emerging paradigm that integrates Graph-based Retrieval-Augmented Generation (RAG) with Agentic RAG.&amp;nbsp;&lt;span&gt;While large language models know a lot, their knowledge is frozen at training time and they often suffer from hallucinations. RAG is the standard workaround: before the model answers, fetch relevant text from an external corpus and generate response based on the it. Two lines of work have pushed RAG in different directions: (1) GraphRAG changes what the model retrieves from: instead of a pile of text chunks indexed by similarity, it builds a knowledge graph of entities and their relations, summarizes densely connected regions, and retrieves over that. (2) Agentic RAG changes how retrieval happens: moving beyond one shot generation based on user query, an agent plans, acts, critiques its own work, keeps memory across steps, and then retrieves multiple times as needed. Recent work combines the two, with Karpathy's LLM Wiki as a salient example of non-tech-savvy solutions. The agent's planning, acting, critiquing, and remembering all operate over graph operations. The graph stops being a passive lookup table and becomes the space the agent moves through. This survey treats such combination as a research area in its own right. We organize recent primary papers on a 4x3 grid (four agent roles vs. three graph operations) grounded in a central observation: pure GraphRAG and standalone Agentic RAG each possess recurring failure modes, and the combination of the two paradigms can effectively mitigate these. The body of the survey covers seven method families that populate the grid: single-agent iterative traversal, self-evolving GraphRAG, RL-trained graph walkers, multi-agent graph systems, agentic graph construction, persistent graph memory, and hybrid structured\u2013unstructured retrieval. Three application areas ground the discussion: medicine, legal reasoning, and cyber threat intelligence. Furthermore, recent papers reach directly opposing conclusions about whether graphs are still needed once an agent is in the loop. We trace where the disagreement comes from, and discuss evaluation protocols that jointly score agent trajectories and retrievals, alongside the adversarial robustness of agent\u2013graph systems.&lt;/span&gt; &lt;/div&gt;",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: "
+    ],
+    "retrieval_hit": false,
+    "token_f1": 0.16363636363636366,
+    "judge": {
+      "score": 3,
+      "correct": false,
+      "reasoning": "The model answer touches on the limitations of existing methods in the context of knowledge graphs and question answering, but it does not clearly articulate the main topic or contribution of the paper as effectively as the reference answer. The reference answer provides a broader context about knowledge graphs, the task of KGQA, and the contrasting strengths of LLMs and GNNs, which is essential for understanding the paper's contribution."
+    }
+  },
+  {
+    "id": "q007",
+    "question_type": "authors",
+    "question": "Who are the authors of the paper 'Hybrid Graph Neural Network and Large Language Model Framework for Robust Knowledge Graph Question Answering via Retrieval-Augmented Generation'?",
+    "ground_truth": "Sohail Khan",
+    "ground_truth_doc_ids": [
+      "10.22214/ijraset.2026.82233"
+    ],
+    "answer": "Recent GraphRAG methods based on knowledge graphs (KGs) primarily rely on either under-reasoning or a structural path-level retriever, which prevents them from jointly capturing fine-grained semantic relevance and explicit multi-hop reasoning paths.",
+    "retrieved_doc_ids": [
+      "10.3390/app16052244",
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.2139/ssrn.6713979",
+      "10.55041/isjem07213"
+    ],
+    "retrieved_contexts": [
+      "Title: Hybrid Retrieval-Augmented Generation: Semantic and Structural Integration for Large Language Model Reasoning\nAuthors: Hyewon Lee; Sungsu Lim\nPublished: 2026-02-26\nAbstract: Recent GraphRAG methods based on knowledge graphs (KGs) primarily rely on either under-reasoning or a structural path-level retriever, which prevents them from jointly capturing fine-grained semantic relevance and explicit multi-hop reasoning paths. This separation often results in semantic mismatch\u2014where logical links are missing\u2014or structural over-constraint in reasoning\u2014 where rigid dependencies limit flexible reasoning\u2014thereby degrading both answer accuracy and the reliability of evidence in complex KGQA tasks. To address these issues, we propose HybRAG, a hybrid retrieval framework that synergistically integrates a semantic node-level retriever and structural path-level retriever. HybRAG constructs a hybrid subgraph that jointly reflects the semantic proximity of entities and the relational structures encoded in the KG. Furthermore, we incorporate retrieval-augmented fine-tuning, which enables the model to internalize advanced reasoning strategies for interpreting disparate semantic and structural signals, rather than merely memorizing domain facts. Through extensive experiments on the WebQSP and CWQ benchmarks, we demonstrate that HybRAG effectively bridges the gap between LLM-centric semantic approaches and GNN-centric structural approaches, outperforming single-retriever baselines. Our findings, including detailed sensitivity and ablation analyses, provide empirical evidence that the systematic alignment of semantic and structural signals is essential for ensuring the reasoning reliability and scalability of next-generation GraphRAG systems.",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: A Survey of Agentic GraphRAG: From Retrieval-augmented Generation to Graph-native Agents\nAuthors: Zihan Chen; Lei Zheng; Di Zhu\nPublished: 2026-01-01\nAbstract: &lt;div&gt; This survey provides a comprehensive analysis of Agentic GraphRAG, an emerging paradigm that integrates Graph-based Retrieval-Augmented Generation (RAG) with Agentic RAG.&amp;nbsp;&lt;span&gt;While large language models know a lot, their knowledge is frozen at training time and they often suffer from hallucinations. RAG is the standard workaround: before the model answers, fetch relevant text from an external corpus and generate response based on the it. Two lines of work have pushed RAG in different directions: (1) GraphRAG changes what the model retrieves from: instead of a pile of text chunks indexed by similarity, it builds a knowledge graph of entities and their relations, summarizes densely connected regions, and retrieves over that. (2) Agentic RAG changes how retrieval happens: moving beyond one shot generation based on user query, an agent plans, acts, critiques its own work, keeps memory across steps, and then retrieves multiple times as needed. Recent work combines the two, with Karpathy's LLM Wiki as a salient example of non-tech-savvy solutions. The agent's planning, acting, critiquing, and remembering all operate over graph operations. The graph stops being a passive lookup table and becomes the space the agent moves through. This survey treats such combination as a research area in its own right. We organize recent primary papers on a 4x3 grid (four agent roles vs. three graph operations) grounded in a central observation: pure GraphRAG and standalone Agentic RAG each possess recurring failure modes, and the combination of the two paradigms can effectively mitigate these. The body of the survey covers seven method families that populate the grid: single-agent iterative traversal, self-evolving GraphRAG, RL-trained graph walkers, multi-agent graph systems, agentic graph construction, persistent graph memory, and hybrid structured\u2013unstructured retrieval. Three application areas ground the discussion: medicine, legal reasoning, and cyber threat intelligence. Furthermore, recent papers reach directly opposing conclusions about whether graphs are still needed once an agent is in the loop. We trace where the disagreement comes from, and discuss evaluation protocols that jointly score agent trajectories and retrievals, alongside the adversarial robustness of agent\u2013graph systems.&lt;/span&gt; &lt;/div&gt;",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: "
+    ],
+    "retrieval_hit": false,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 1,
+      "correct": false,
+      "reasoning": "The model answer does not provide the names of the authors of the paper, which is the specific information requested in the question. Instead, it discusses GraphRAG methods, which is irrelevant to the question."
+    }
+  },
+  {
+    "id": "q008",
+    "question_type": "date",
+    "question": "When was the paper 'Hybrid Graph Neural Network and Large Language Model Framework for Robust Knowledge Graph Question Answering via Retrieval-Augmented Generation' published?",
+    "ground_truth": "2026-05-31",
+    "ground_truth_doc_ids": [
+      "10.22214/ijraset.2026.82233"
+    ],
+    "answer": "2026-02-26",
+    "retrieved_doc_ids": [
+      "10.3390/app16052244",
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.2139/ssrn.6713979",
+      "10.6028/nist.ir.8579a"
+    ],
+    "retrieved_contexts": [
+      "Title: Hybrid Retrieval-Augmented Generation: Semantic and Structural Integration for Large Language Model Reasoning\nAuthors: Hyewon Lee; Sungsu Lim\nPublished: 2026-02-26\nAbstract: Recent GraphRAG methods based on knowledge graphs (KGs) primarily rely on either under-reasoning or a structural path-level retriever, which prevents them from jointly capturing fine-grained semantic relevance and explicit multi-hop reasoning paths. This separation often results in semantic mismatch\u2014where logical links are missing\u2014or structural over-constraint in reasoning\u2014 where rigid dependencies limit flexible reasoning\u2014thereby degrading both answer accuracy and the reliability of evidence in complex KGQA tasks. To address these issues, we propose HybRAG, a hybrid retrieval framework that synergistically integrates a semantic node-level retriever and structural path-level retriever. HybRAG constructs a hybrid subgraph that jointly reflects the semantic proximity of entities and the relational structures encoded in the KG. Furthermore, we incorporate retrieval-augmented fine-tuning, which enables the model to internalize advanced reasoning strategies for interpreting disparate semantic and structural signals, rather than merely memorizing domain facts. Through extensive experiments on the WebQSP and CWQ benchmarks, we demonstrate that HybRAG effectively bridges the gap between LLM-centric semantic approaches and GNN-centric structural approaches, outperforming single-retriever baselines. Our findings, including detailed sensitivity and ablation analyses, provide empirical evidence that the systematic alignment of semantic and structural signals is essential for ensuring the reasoning reliability and scalability of next-generation GraphRAG systems.",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: A Survey of Agentic GraphRAG: From Retrieval-augmented Generation to Graph-native Agents\nAuthors: Zihan Chen; Lei Zheng; Di Zhu\nPublished: 2026-01-01\nAbstract: &lt;div&gt; This survey provides a comprehensive analysis of Agentic GraphRAG, an emerging paradigm that integrates Graph-based Retrieval-Augmented Generation (RAG) with Agentic RAG.&amp;nbsp;&lt;span&gt;While large language models know a lot, their knowledge is frozen at training time and they often suffer from hallucinations. RAG is the standard workaround: before the model answers, fetch relevant text from an external corpus and generate response based on the it. Two lines of work have pushed RAG in different directions: (1) GraphRAG changes what the model retrieves from: instead of a pile of text chunks indexed by similarity, it builds a knowledge graph of entities and their relations, summarizes densely connected regions, and retrieves over that. (2) Agentic RAG changes how retrieval happens: moving beyond one shot generation based on user query, an agent plans, acts, critiques its own work, keeps memory across steps, and then retrieves multiple times as needed. Recent work combines the two, with Karpathy's LLM Wiki as a salient example of non-tech-savvy solutions. The agent's planning, acting, critiquing, and remembering all operate over graph operations. The graph stops being a passive lookup table and becomes the space the agent moves through. This survey treats such combination as a research area in its own right. We organize recent primary papers on a 4x3 grid (four agent roles vs. three graph operations) grounded in a central observation: pure GraphRAG and standalone Agentic RAG each possess recurring failure modes, and the combination of the two paradigms can effectively mitigate these. The body of the survey covers seven method families that populate the grid: single-agent iterative traversal, self-evolving GraphRAG, RL-trained graph walkers, multi-agent graph systems, agentic graph construction, persistent graph memory, and hybrid structured\u2013unstructured retrieval. Three application areas ground the discussion: medicine, legal reasoning, and cyber threat intelligence. Furthermore, recent papers reach directly opposing conclusions about whether graphs are still needed once an agent is in the loop. We trace where the disagreement comes from, and discuss evaluation protocols that jointly score agent trajectories and retrievals, alongside the adversarial robustness of agent\u2013graph systems.&lt;/span&gt; &lt;/div&gt;",
+      "Title: Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems\nAuthors: Megas Katerina\nPublished: 2026-01-01\nAbstract: "
+    ],
+    "retrieval_hit": false,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 2,
+      "correct": false,
+      "reasoning": "The model answer provides a date that is earlier than the reference answer, indicating it is incorrect. The reference date is the accurate publication date."
+    }
+  },
+  {
+    "id": "q009",
+    "question_type": "summary",
+    "question": "What is the main topic or contribution of the paper titled 'Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference'?",
+    "ground_truth": "Abstract - This work focuses on the two crucial bottlenecks in Retrieval-Augmented Generation (RAG): high inference latency and expensive computation cost. RAG enhances the factual correctness of Large Language Models (LLMs) by utilizing external knowledge sources; However, the auto-To achieve a good recall, the system applies a two-way retrieval mechanism: Dense retrieval: This module uses BAAI/bge-small-en-v1.5 to create a 384-dimensional embedding space, where queries and documents are mapped. The embeddings are stored in a FAISS IndexFlatL2. Sparse retrieval: This module uses TF-IDF vector",
+    "ground_truth_doc_ids": [
+      "10.55041/isjem07213"
+    ],
+    "answer": "",
+    "retrieved_doc_ids": [
+      "10.55041/isjem07213",
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.6028/nist.ir.8579a"
+    ],
+    "retrieved_contexts": [
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: ",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems\nAuthors: Megas Katerina\nPublished: 2026-01-01\nAbstract: "
+    ],
+    "retrieval_hit": true,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 3,
+      "correct": false,
+      "reasoning": "The model answer does not fully capture the main contributions of the paper, particularly the focus on high inference latency and computation costs. It also lacks clarity and completeness in explaining the retrieval mechanisms."
+    }
+  },
+  {
+    "id": "q010",
+    "question_type": "authors",
+    "question": "Who are the authors of the paper 'Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference'?",
+    "ground_truth": "Dr. Sumalatha P; Manoj Kumar",
+    "ground_truth_doc_ids": [
+      "10.55041/isjem07213"
+    ],
+    "answer": "",
+    "retrieved_doc_ids": [
+      "10.55041/isjem07213",
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.6028/nist.ir.8579a"
+    ],
+    "retrieved_contexts": [
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: ",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems\nAuthors: Megas Katerina\nPublished: 2026-01-01\nAbstract: "
+    ],
+    "retrieval_hit": true,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 5,
+      "correct": true,
+      "reasoning": "The model answer correctly identifies the authors of the paper as Dr. Sumalatha P and Manoj Kumar, matching the reference answer exactly."
+    }
+  },
+  {
+    "id": "q011",
+    "question_type": "date",
+    "question": "When was the paper 'Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference' published?",
+    "ground_truth": "2026-05-06",
+    "ground_truth_doc_ids": [
+      "10.55041/isjem07213"
+    ],
+    "answer": "2018-01-01",
+    "retrieved_doc_ids": [
+      "10.55041/isjem07213",
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.6028/nist.ir.8579a"
+    ],
+    "retrieved_contexts": [
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: ",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems\nAuthors: Megas Katerina\nPublished: 2026-01-01\nAbstract: "
+    ],
+    "retrieval_hit": true,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 1,
+      "correct": false,
+      "reasoning": "The model answer is incorrect as it provides a date (2018-01-01) that does not match the reference answer (2026-05-06). The model answer is significantly earlier than the reference date."
+    }
+  },
+  {
+    "id": "q012",
+    "question_type": "summary",
+    "question": "What is the main topic or contribution of the paper titled 'An Exploratory Study of Agentic Retrieval Augmented Generation for Mental Health Oriented Language Models'?",
+    "ground_truth": "Mental health conditions affect over one billion individuals globally and remain challenging to assess accurately due to fragmented clinical data and subjective evaluation methods. Mental health support systems increasingly rely on large language models (LLMs) due to their capabilities in natural language understanding and response generation. While retrieval augmented generation (RAG) and agentic frameworks have improved grounded generation in several domains, there is limited understanding of how such approaches affect response quality in mental health related tasks. In particular, the impac",
+    "ground_truth_doc_ids": [
+      "10.32473/flairs.39.1.141782"
+    ],
+    "answer": "Mental health conditions affect over one billion individuals globally and remain challenging to assess accurately due to fragmented clinical data and subjective evaluation methods.",
+    "retrieved_doc_ids": [
+      "10.32473/flairs.39.1.141782",
+      "10.20944/preprints202602.0996.v1",
+      "10.4018/979-8-3373-5017-2.ch003"
+    ],
+    "retrieved_contexts": [
+      "Title: An Exploratory Study of Agentic Retrieval Augmented Generation for Mental Health Oriented Language Models\nAuthors: Khoa Pham; Jiacheng Li; Hassan S. Al Khatib; Shahram Rahimi; Noorbakhsh Amiri Golilarz; Andy Perkins\nPublished: 2018-01-01\nAbstract: Mental health conditions affect over one billion individuals globally and remain challenging to assess accurately due to fragmented clinical data and subjective evaluation methods. Mental health support systems increasingly rely on large language models (LLMs) due to their capabilities in natural language understanding and response generation. While retrieval augmented generation (RAG) and agentic frameworks have improved grounded generation in several domains, there is limited understanding of how such approaches affect response quality in mental health related tasks. In particular, the impact of structured context management and autonomous refinement on clinical relevance, empathy, completeness, and safety remains underexplored. In this study, we investigate the effects of agentic RAG on the performance of multiple mental health oriented language models. We adopt a common pipeline configuration that integrates patient dialogue, structured patient history, and externally retrieved clinical knowledge. The pipeline consists of coordinated stages for patient context retrieval, context augmentation, and response generation with autonomous evaluation and iterative refinement. We conduct empirical evaluations across four mental health models under this pipeline and analyze their performance in terms of medical accuracy, empathy, completeness, safety, and overall response quality. Our results show consistent trends toward improved responses when structured context handling and agentic refinement are applied, indicating that these components influence model behavior independent of architecture. This work provides insight into how agentic RAG influences model outputs in mental health applications and highlights the importance of context engineering and quality control in LLM based support systems. These findings indicate that Agentic Context Engineering (ACE) may contribute to improved reasoning depth, contextual alignment, and patient centered response quality across diverse models. However, despite the improvements observed, the framework remains an early step toward more reliable AI assisted mental health assessment. Continued research is needed to refine model architectures, optimize prompt engineering, and expand evaluation across broader and more diverse clinical contexts to ensure safety, consistency, and real world applicability.",
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: "
+    ],
+    "retrieval_hit": true,
+    "token_f1": 0.5176470588235293,
+    "judge": {
+      "score": 2,
+      "correct": false,
+      "reasoning": "The model answer only partially addresses the main topic of the paper by mentioning the global impact of mental health conditions and the challenges in assessment. However, it fails to discuss the specific contributions of the paper regarding the use of retrieval augmented generation (RAG) and agentic frameworks in improving response quality for mental health tasks, which is a key aspect of the reference answer."
+    }
+  },
+  {
+    "id": "q013",
+    "question_type": "authors",
+    "question": "Who are the authors of the paper 'An Exploratory Study of Agentic Retrieval Augmented Generation for Mental Health Oriented Language Models'?",
+    "ground_truth": "Khoa Pham; Jiacheng Li; Hassan S. Al Khatib; Shahram Rahimi; Noorbakhsh Amiri Golilarz; Andy Perkins",
+    "ground_truth_doc_ids": [
+      "10.32473/flairs.39.1.141782"
+    ],
+    "answer": "Mental health conditions affect over one billion individuals globally and remain challenging to assess accurately due to fragmented clinical data and subjective evaluation methods.",
+    "retrieved_doc_ids": [
+      "10.32473/flairs.39.1.141782",
+      "10.20944/preprints202602.0996.v1",
+      "10.4018/979-8-3373-5017-2.ch003"
+    ],
+    "retrieved_contexts": [
+      "Title: An Exploratory Study of Agentic Retrieval Augmented Generation for Mental Health Oriented Language Models\nAuthors: Khoa Pham; Jiacheng Li; Hassan S. Al Khatib; Shahram Rahimi; Noorbakhsh Amiri Golilarz; Andy Perkins\nPublished: 2018-01-01\nAbstract: Mental health conditions affect over one billion individuals globally and remain challenging to assess accurately due to fragmented clinical data and subjective evaluation methods. Mental health support systems increasingly rely on large language models (LLMs) due to their capabilities in natural language understanding and response generation. While retrieval augmented generation (RAG) and agentic frameworks have improved grounded generation in several domains, there is limited understanding of how such approaches affect response quality in mental health related tasks. In particular, the impact of structured context management and autonomous refinement on clinical relevance, empathy, completeness, and safety remains underexplored. In this study, we investigate the effects of agentic RAG on the performance of multiple mental health oriented language models. We adopt a common pipeline configuration that integrates patient dialogue, structured patient history, and externally retrieved clinical knowledge. The pipeline consists of coordinated stages for patient context retrieval, context augmentation, and response generation with autonomous evaluation and iterative refinement. We conduct empirical evaluations across four mental health models under this pipeline and analyze their performance in terms of medical accuracy, empathy, completeness, safety, and overall response quality. Our results show consistent trends toward improved responses when structured context handling and agentic refinement are applied, indicating that these components influence model behavior independent of architecture. This work provides insight into how agentic RAG influences model outputs in mental health applications and highlights the importance of context engineering and quality control in LLM based support systems. These findings indicate that Agentic Context Engineering (ACE) may contribute to improved reasoning depth, contextual alignment, and patient centered response quality across diverse models. However, despite the improvements observed, the framework remains an early step toward more reliable AI assisted mental health assessment. Continued research is needed to refine model architectures, optimize prompt engineering, and expand evaluation across broader and more diverse clinical contexts to ensure safety, consistency, and real world applicability.",
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: "
+    ],
+    "retrieval_hit": true,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 1,
+      "correct": false,
+      "reasoning": "The model answer does not provide the names of the authors as requested in the question. Instead, it discusses the impact of mental health conditions, which is irrelevant to the question."
+    }
+  },
+  {
+    "id": "q014",
+    "question_type": "date",
+    "question": "When was the paper 'An Exploratory Study of Agentic Retrieval Augmented Generation for Mental Health Oriented Language Models' published?",
+    "ground_truth": "2026-05-06",
+    "ground_truth_doc_ids": [
+      "10.32473/flairs.39.1.141782"
+    ],
+    "answer": "2018-01-01",
+    "retrieved_doc_ids": [
+      "10.32473/flairs.39.1.141782",
+      "10.20944/preprints202602.0996.v1",
+      "10.6028/nist.ir.8579a"
+    ],
+    "retrieved_contexts": [
+      "Title: An Exploratory Study of Agentic Retrieval Augmented Generation for Mental Health Oriented Language Models\nAuthors: Khoa Pham; Jiacheng Li; Hassan S. Al Khatib; Shahram Rahimi; Noorbakhsh Amiri Golilarz; Andy Perkins\nPublished: 2018-01-01\nAbstract: Mental health conditions affect over one billion individuals globally and remain challenging to assess accurately due to fragmented clinical data and subjective evaluation methods. Mental health support systems increasingly rely on large language models (LLMs) due to their capabilities in natural language understanding and response generation. While retrieval augmented generation (RAG) and agentic frameworks have improved grounded generation in several domains, there is limited understanding of how such approaches affect response quality in mental health related tasks. In particular, the impact of structured context management and autonomous refinement on clinical relevance, empathy, completeness, and safety remains underexplored. In this study, we investigate the effects of agentic RAG on the performance of multiple mental health oriented language models. We adopt a common pipeline configuration that integrates patient dialogue, structured patient history, and externally retrieved clinical knowledge. The pipeline consists of coordinated stages for patient context retrieval, context augmentation, and response generation with autonomous evaluation and iterative refinement. We conduct empirical evaluations across four mental health models under this pipeline and analyze their performance in terms of medical accuracy, empathy, completeness, safety, and overall response quality. Our results show consistent trends toward improved responses when structured context handling and agentic refinement are applied, indicating that these components influence model behavior independent of architecture. This work provides insight into how agentic RAG influences model outputs in mental health applications and highlights the importance of context engineering and quality control in LLM based support systems. These findings indicate that Agentic Context Engineering (ACE) may contribute to improved reasoning depth, contextual alignment, and patient centered response quality across diverse models. However, despite the improvements observed, the framework remains an early step toward more reliable AI assisted mental health assessment. Continued research is needed to refine model architectures, optimize prompt engineering, and expand evaluation across broader and more diverse clinical contexts to ensure safety, consistency, and real world applicability.",
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems\nAuthors: Megas Katerina\nPublished: 2026-01-01\nAbstract: "
+    ],
+    "retrieval_hit": true,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 1,
+      "correct": false,
+      "reasoning": "The model answer provides a date that is incorrect and does not match the reference answer."
+    }
+  },
+  {
+    "id": "q015",
+    "question_type": "summary",
+    "question": "What is the main topic or contribution of the paper titled '0346 Retrieval Augmented Generation Improves Large Language Model Performance in Sleep Medicine'?",
+    "ground_truth": "Abstract Introduction While Large Language Models (LLMs) offer generative capabilities, generic models often lack domain-specific grounding, leading to hallucinations in high-stakes contexts. However, LLMs can serve as clinical decision support tools if augmented with specific domain data. This study evaluates the utility of Retrieval-Augmented Generation (RAG) applied to open-source LLMs, utilizing a curated knowledge base of authoritative sleep medicine textbooks, to quantify improvement in performance. Methods We evaluated four open-source models\u2014Llama-70B, Llama-8B, Qwen-14B, and Qwen-235B",
+    "ground_truth_doc_ids": [
+      "10.1093/sleep/zsag091.0346"
+    ],
+    "answer": "Abstract Introduction While Large Language Models (LLMs) offer generative capabilities, generic models often lack domain-specific grounding, leading to hallucinations in high-stakes contexts.",
+    "retrieved_doc_ids": [
+      "10.1093/sleep/zsag091.0346",
+      "10.1093/sleep/zsag091.0346",
+      "10.20944/preprints202602.0996.v1",
+      "10.4018/979-8-3373-5017-2.ch003"
+    ],
+    "retrieved_contexts": [
+      "Title: 0346 Retrieval ...\nAuthors: Joseph Cheung; Pengze Li; Anshum Patel; SaiKrishna Vallamchetla; Het Contractor; Hayden Heninger; Cui Tao\nPublished: 2018-01-01\nAbstract: Abstract Introduction While Large Language Models (LLMs) offer generative capabilities, generic models often lack domain-specific grounding, leading to hallucinations in high-stakes contexts. However, LLMs can serve as clinical decision support tools if augmented with specific domain data. This study evaluates the utility of Retrieval-Augmented Generation (RAG) applied to open-source LLMs, utilizing a curated knowledge base of authoritative sleep medicine textbooks, to quantify improvement in performance. Methods We evaluated four open-source models\u2014Llama-70B, Llama-8B, Qwen-14B, and Qwen-235B, linked to a RAG system indexing five standard textbooks, including ICSD-3 TR. Models were tested on sleep board\u2013style MCQs and clinical vignettes diagnostic accuracy. Performance was assessed across nine configurations derived from three factors: RAG pipeline complexity (Plain vs. Complicated), textbook preprocessing (Uncleaned vs. Cleaned/TOC-aligned), and retriever type (Dense-only vs. Hybrid). Metrics included MCQ Accuracy and the rates at which the correct diagnosis appeared as the top result or within the top 5 differential diagnosis lists for vignettes. Results RAG consistently outperformed the no-RAG baseline, yielding absolute performance gains of 5.6%\u201310.7% for MCQs and 8.1%\u201310.2% for the top diagnosis in cases across all models. For MCQs, Qwen-235B achieved the highest accuracy of 87.3% (vs. 81.7% baseline) using the Plain RAG configuration with Cleaned (TOC-aligned) Hybrid retrieval. Llama-70B followed with 83.6% in the same configuration. For case vignettes, Qwen-235B achieved a correct top diagnosis rate of 66.3% and a correct diagnosis rate within the top 5 differential diagnosis lists of 90.8% using Cleaned Hybrid retrieval configurations. Hybrid retrieval (Dense + Sparse) consistently surpassed Dense-only methods. Notably, while larger models benefited from Cleaned text, smaller models (e.g., Qwen-14B) achieved higher top diagnosis rates with Uncleaned text (57.1% vs. 51.0%), suggesting a dependency on redundant context in lower-parameter settings. Conclusion RAG significantly enhances knowledge performance of open-source LLMs in sleep medicine. Hybrid retrieval and curated, TOC-aligned knowledge bases yield optimal results for large models, whereas smaller models benefit from the redundancy of uncleaned text. These findings suggest that RAG systems can augment LLMs in domain specific knowledge for clinical decision support. Support (if any)",
+      "Title: 0346 Retrieval ...\nAuthors: Joseph Cheung; Pengze Li; Anshum Patel; SaiKrishna Vallamchetla; Het Contractor; Hayden Heninger; Cui Tao\nPublished: 2018-01-01\nAbstract: Abstract Introduction While Large Language Models (LLMs) offer generative capabilities, generic models often lack domain-specific grounding, leading to hallucinations in high-stakes contexts. However, LLMs can serve as clinical decision support tools if augmented with specific domain data. This study evaluates the utility of Retrieval-Augmented Generation (RAG) applied to open-source LLMs, utilizing a curated knowledge base of authoritative sleep medicine textbooks, to quantify improvement in performance. Methods We evaluated four open-source models\u2014Llama-70B, Llama-8B, Qwen-14B, and Qwen-235B, linked to a RAG system indexing five standard textbooks, including ICSD-3 TR. Models were tested on sleep board\u2013style MCQs and clinical vignettes diagnostic accuracy. Performance was assessed across nine configurations derived from three factors: RAG pipeline complexity (Plain vs. Complicated), textbook preprocessing (Uncleaned vs. Cleaned/TOC-aligned), and retriever type (Dense-only vs. Hybrid). Metrics included MCQ Accuracy and the rates at which the correct diagnosis appeared as the top result or within the top 5 differential diagnosis lists for vignettes. Results RAG consistently outperformed the no-RAG baseline, yielding absolute performance gains of 5.6%\u201310.7% for MCQs and 8.1%\u201310.2% for the top diagnosis in cases across all models. For MCQs, Qwen-235B achieved the highest accuracy of 87.3% (vs. 81.7% baseline) using the Plain RAG configuration with Cleaned (TOC-aligned) Hybrid retrieval. Llama-70B followed with 83.6% in the same configuration. For case vignettes, Qwen-235B achieved a correct top diagnosis rate of 66.3% and a correct diagnosis rate within the top 5 differential diagnosis lists of 90.8% using Cleaned Hybrid retrieval configurations. Hybrid retrieval (Dense + Sparse) consistently surpassed Dense-only methods. Notably, while larger models benefited from Cleaned text, smaller models (e.g., Qwen-14B) achieved higher top diagnosis rates with Uncleaned text (57.1% vs. 51.0%), suggesting a dependency on redundant context in lower-parameter settings. Conclusion RAG significantly enhances knowledge performance of open-source LLMs in sleep medicine. Hybrid retrieval and curated, TOC-aligned knowledge bases yield optimal results for large models, whereas smaller models benefit from the redundancy of uncleaned text. These findings suggest that RAG systems can augment LLMs in domain specific knowledge for clinical decision support. Support (if any)",
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: "
+    ],
+    "retrieval_hit": true,
+    "token_f1": 0.4666666666666667,
+    "judge": {
+      "score": 2,
+      "correct": false,
+      "reasoning": "The model answer only partially addresses the main topic of the paper by mentioning the limitations of generic LLMs but fails to include the key contributions of the study, such as the evaluation of Retrieval-Augmented Generation (RAG) and its application to sleep medicine. It lacks details about the methodology and the specific models evaluated."
+    }
+  },
+  {
+    "id": "q016",
+    "question_type": "authors",
+    "question": "Who are the authors of the paper '0346 Retrieval Augmented Generation Improves Large Language Model Performance in Sleep Medicine'?",
+    "ground_truth": "Joseph Cheung; Pengze Li; Anshum Patel; SaiKrishna Vallamchetla; Het Contractor; Hayden Heninger; Cui Tao",
+    "ground_truth_doc_ids": [
+      "10.1093/sleep/zsag091.0346"
+    ],
+    "answer": "Abstract Introduction While Large Language Models (LLMs) offer generative capabilities, generic models often lack domain-specific grounding, leading to hallucinations in high-stakes contexts.",
+    "retrieved_doc_ids": [
+      "10.1093/sleep/zsag091.0346",
+      "10.1093/sleep/zsag091.0346",
+      "10.20944/preprints202602.0996.v1",
+      "10.4018/979-8-3373-5017-2.ch003"
+    ],
+    "retrieved_contexts": [
+      "Title: 0346 Retrieval ...\nAuthors: Joseph Cheung; Pengze Li; Anshum Patel; SaiKrishna Vallamchetla; Het Contractor; Hayden Heninger; Cui Tao\nPublished: 2018-01-01\nAbstract: Abstract Introduction While Large Language Models (LLMs) offer generative capabilities, generic models often lack domain-specific grounding, leading to hallucinations in high-stakes contexts. However, LLMs can serve as clinical decision support tools if augmented with specific domain data. This study evaluates the utility of Retrieval-Augmented Generation (RAG) applied to open-source LLMs, utilizing a curated knowledge base of authoritative sleep medicine textbooks, to quantify improvement in performance. Methods We evaluated four open-source models\u2014Llama-70B, Llama-8B, Qwen-14B, and Qwen-235B, linked to a RAG system indexing five standard textbooks, including ICSD-3 TR. Models were tested on sleep board\u2013style MCQs and clinical vignettes diagnostic accuracy. Performance was assessed across nine configurations derived from three factors: RAG pipeline complexity (Plain vs. Complicated), textbook preprocessing (Uncleaned vs. Cleaned/TOC-aligned), and retriever type (Dense-only vs. Hybrid). Metrics included MCQ Accuracy and the rates at which the correct diagnosis appeared as the top result or within the top 5 differential diagnosis lists for vignettes. Results RAG consistently outperformed the no-RAG baseline, yielding absolute performance gains of 5.6%\u201310.7% for MCQs and 8.1%\u201310.2% for the top diagnosis in cases across all models. For MCQs, Qwen-235B achieved the highest accuracy of 87.3% (vs. 81.7% baseline) using the Plain RAG configuration with Cleaned (TOC-aligned) Hybrid retrieval. Llama-70B followed with 83.6% in the same configuration. For case vignettes, Qwen-235B achieved a correct top diagnosis rate of 66.3% and a correct diagnosis rate within the top 5 differential diagnosis lists of 90.8% using Cleaned Hybrid retrieval configurations. Hybrid retrieval (Dense + Sparse) consistently surpassed Dense-only methods. Notably, while larger models benefited from Cleaned text, smaller models (e.g., Qwen-14B) achieved higher top diagnosis rates with Uncleaned text (57.1% vs. 51.0%), suggesting a dependency on redundant context in lower-parameter settings. Conclusion RAG significantly enhances knowledge performance of open-source LLMs in sleep medicine. Hybrid retrieval and curated, TOC-aligned knowledge bases yield optimal results for large models, whereas smaller models benefit from the redundancy of uncleaned text. These findings suggest that RAG systems can augment LLMs in domain specific knowledge for clinical decision support. Support (if any)",
+      "Title: 0346 Retrieval ...\nAuthors: Joseph Cheung; Pengze Li; Anshum Patel; SaiKrishna Vallamchetla; Het Contractor; Hayden Heninger; Cui Tao\nPublished: 2018-01-01\nAbstract: Abstract Introduction While Large Language Models (LLMs) offer generative capabilities, generic models often lack domain-specific grounding, leading to hallucinations in high-stakes contexts. However, LLMs can serve as clinical decision support tools if augmented with specific domain data. This study evaluates the utility of Retrieval-Augmented Generation (RAG) applied to open-source LLMs, utilizing a curated knowledge base of authoritative sleep medicine textbooks, to quantify improvement in performance. Methods We evaluated four open-source models\u2014Llama-70B, Llama-8B, Qwen-14B, and Qwen-235B, linked to a RAG system indexing five standard textbooks, including ICSD-3 TR. Models were tested on sleep board\u2013style MCQs and clinical vignettes diagnostic accuracy. Performance was assessed across nine configurations derived from three factors: RAG pipeline complexity (Plain vs. Complicated), textbook preprocessing (Uncleaned vs. Cleaned/TOC-aligned), and retriever type (Dense-only vs. Hybrid). Metrics included MCQ Accuracy and the rates at which the correct diagnosis appeared as the top result or within the top 5 differential diagnosis lists for vignettes. Results RAG consistently outperformed the no-RAG baseline, yielding absolute performance gains of 5.6%\u201310.7% for MCQs and 8.1%\u201310.2% for the top diagnosis in cases across all models. For MCQs, Qwen-235B achieved the highest accuracy of 87.3% (vs. 81.7% baseline) using the Plain RAG configuration with Cleaned (TOC-aligned) Hybrid retrieval. Llama-70B followed with 83.6% in the same configuration. For case vignettes, Qwen-235B achieved a correct top diagnosis rate of 66.3% and a correct diagnosis rate within the top 5 differential diagnosis lists of 90.8% using Cleaned Hybrid retrieval configurations. Hybrid retrieval (Dense + Sparse) consistently surpassed Dense-only methods. Notably, while larger models benefited from Cleaned text, smaller models (e.g., Qwen-14B) achieved higher top diagnosis rates with Uncleaned text (57.1% vs. 51.0%), suggesting a dependency on redundant context in lower-parameter settings. Conclusion RAG significantly enhances knowledge performance of open-source LLMs in sleep medicine. Hybrid retrieval and curated, TOC-aligned knowledge bases yield optimal results for large models, whereas smaller models benefit from the redundancy of uncleaned text. These findings suggest that RAG systems can augment LLMs in domain specific knowledge for clinical decision support. Support (if any)",
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: "
+    ],
+    "retrieval_hit": true,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 1,
+      "correct": false,
+      "reasoning": "The model answer does not provide any information about the authors of the paper, which is the specific question asked. Instead, it discusses the capabilities of Large Language Models, which is irrelevant to the question."
+    }
+  },
+  {
+    "id": "q017",
+    "question_type": "date",
+    "question": "When was the paper '0346 Retrieval Augmented Generation Improves Large Language Model Performance in Sleep Medicine' published?",
+    "ground_truth": "2026-05-01",
+    "ground_truth_doc_ids": [
+      "10.1093/sleep/zsag091.0346"
+    ],
+    "answer": "2018-01-01",
+    "retrieved_doc_ids": [
+      "10.1093/sleep/zsag091.0346",
+      "10.1093/sleep/zsag091.0346",
+      "10.20944/preprints202602.0996.v1",
+      "10.70121/001c.158711"
+    ],
+    "retrieved_contexts": [
+      "Title: 0346 Retrieval ...\nAuthors: Joseph Cheung; Pengze Li; Anshum Patel; SaiKrishna Vallamchetla; Het Contractor; Hayden Heninger; Cui Tao\nPublished: 2018-01-01\nAbstract: Abstract Introduction While Large Language Models (LLMs) offer generative capabilities, generic models often lack domain-specific grounding, leading to hallucinations in high-stakes contexts. However, LLMs can serve as clinical decision support tools if augmented with specific domain data. This study evaluates the utility of Retrieval-Augmented Generation (RAG) applied to open-source LLMs, utilizing a curated knowledge base of authoritative sleep medicine textbooks, to quantify improvement in performance. Methods We evaluated four open-source models\u2014Llama-70B, Llama-8B, Qwen-14B, and Qwen-235B, linked to a RAG system indexing five standard textbooks, including ICSD-3 TR. Models were tested on sleep board\u2013style MCQs and clinical vignettes diagnostic accuracy. Performance was assessed across nine configurations derived from three factors: RAG pipeline complexity (Plain vs. Complicated), textbook preprocessing (Uncleaned vs. Cleaned/TOC-aligned), and retriever type (Dense-only vs. Hybrid). Metrics included MCQ Accuracy and the rates at which the correct diagnosis appeared as the top result or within the top 5 differential diagnosis lists for vignettes. Results RAG consistently outperformed the no-RAG baseline, yielding absolute performance gains of 5.6%\u201310.7% for MCQs and 8.1%\u201310.2% for the top diagnosis in cases across all models. For MCQs, Qwen-235B achieved the highest accuracy of 87.3% (vs. 81.7% baseline) using the Plain RAG configuration with Cleaned (TOC-aligned) Hybrid retrieval. Llama-70B followed with 83.6% in the same configuration. For case vignettes, Qwen-235B achieved a correct top diagnosis rate of 66.3% and a correct diagnosis rate within the top 5 differential diagnosis lists of 90.8% using Cleaned Hybrid retrieval configurations. Hybrid retrieval (Dense + Sparse) consistently surpassed Dense-only methods. Notably, while larger models benefited from Cleaned text, smaller models (e.g., Qwen-14B) achieved higher top diagnosis rates with Uncleaned text (57.1% vs. 51.0%), suggesting a dependency on redundant context in lower-parameter settings. Conclusion RAG significantly enhances knowledge performance of open-source LLMs in sleep medicine. Hybrid retrieval and curated, TOC-aligned knowledge bases yield optimal results for large models, whereas smaller models benefit from the redundancy of uncleaned text. These findings suggest that RAG systems can augment LLMs in domain specific knowledge for clinical decision support. Support (if any)",
+      "Title: 0346 Retrieval ...\nAuthors: Joseph Cheung; Pengze Li; Anshum Patel; SaiKrishna Vallamchetla; Het Contractor; Hayden Heninger; Cui Tao\nPublished: 2018-01-01\nAbstract: Abstract Introduction While Large Language Models (LLMs) offer generative capabilities, generic models often lack domain-specific grounding, leading to hallucinations in high-stakes contexts. However, LLMs can serve as clinical decision support tools if augmented with specific domain data. This study evaluates the utility of Retrieval-Augmented Generation (RAG) applied to open-source LLMs, utilizing a curated knowledge base of authoritative sleep medicine textbooks, to quantify improvement in performance. Methods We evaluated four open-source models\u2014Llama-70B, Llama-8B, Qwen-14B, and Qwen-235B, linked to a RAG system indexing five standard textbooks, including ICSD-3 TR. Models were tested on sleep board\u2013style MCQs and clinical vignettes diagnostic accuracy. Performance was assessed across nine configurations derived from three factors: RAG pipeline complexity (Plain vs. Complicated), textbook preprocessing (Uncleaned vs. Cleaned/TOC-aligned), and retriever type (Dense-only vs. Hybrid). Metrics included MCQ Accuracy and the rates at which the correct diagnosis appeared as the top result or within the top 5 differential diagnosis lists for vignettes. Results RAG consistently outperformed the no-RAG baseline, yielding absolute performance gains of 5.6%\u201310.7% for MCQs and 8.1%\u201310.2% for the top diagnosis in cases across all models. For MCQs, Qwen-235B achieved the highest accuracy of 87.3% (vs. 81.7% baseline) using the Plain RAG configuration with Cleaned (TOC-aligned) Hybrid retrieval. Llama-70B followed with 83.6% in the same configuration. For case vignettes, Qwen-235B achieved a correct top diagnosis rate of 66.3% and a correct diagnosis rate within the top 5 differential diagnosis lists of 90.8% using Cleaned Hybrid retrieval configurations. Hybrid retrieval (Dense + Sparse) consistently surpassed Dense-only methods. Notably, while larger models benefited from Cleaned text, smaller models (e.g., Qwen-14B) achieved higher top diagnosis rates with Uncleaned text (57.1% vs. 51.0%), suggesting a dependency on redundant context in lower-parameter settings. Conclusion RAG significantly enhances knowledge performance of open-source LLMs in sleep medicine. Hybrid retrieval and curated, TOC-aligned knowledge bases yield optimal results for large models, whereas smaller models benefit from the redundancy of uncleaned text. These findings suggest that RAG systems can augment LLMs in domain specific knowledge for clinical decision support. Support (if any)",
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: The Role of Retrieval-Augmented Generation in Improving Factual Accuracy for Medical Large Language Models\nAuthors: Eason Ni\nPublished: 2026-03-15\nAbstract: <script>alert('xss')</script> GARBLED: Large Language Models (LLMs) that rely solely on parametric memory learned through training have demonstrated strong performance in biomedical question-answering, but their tendency to hallucinate facts and the difficulty of adjusting and adding to the learned knowledge limit their usefulness in clinical settings. Retrieval-Augmented Generation (RAG) has emerged as a promising solution by adding a non-parametric source of memory and grounding LLM outputs to reputable external sources. This paper aims to survey the evolution of RAG methodologies and highlight the most recent developments and shifts in paradigms like Agentic RAG. We highlight current state-of-the-art biomedical RAG systems, the latest evaluation benchmarks, and empirical findings regarding best fine-tuning practices. We also examine technical including lost-in-the-middle effects and scaling behaviour. Ethical concerns surrounding privacy and bias are brought to attention alongside research gaps. Finally, we discuss future directions of RAG in the biomedical field, including integration into Clinical Decision Support systems (CDS)."
+    ],
+    "retrieval_hit": true,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 1,
+      "correct": false,
+      "reasoning": "The model answer provides an incorrect publication date, while the reference answer states the correct date."
+    }
+  },
+  {
+    "id": "q018",
+    "question_type": "summary",
+    "question": "What is the main topic or contribution of the paper titled 'Retrieval-Augmented Large Language Model Agents for Automated Scientific Literature Review Generation'?",
+    "ground_truth": "This study investigates a method that integrates retrieval-augmented mechanisms into large language model agents for scientific literature review generation. The approach addresses the limitations of traditional review models that rely on parametric knowledge with insufficient timeliness and limited coverage. Incorporating external document retrieval and dynamic information fusion into the generation process enhances the accuracy and completeness of the output. The overall framework consists of query encoding, semantic retrieval, document filtering, knowledge fusion, language modeling, task pl",
+    "ground_truth_doc_ids": [
+      "10.20944/preprints202604.0339.v1"
+    ],
+    "answer": "",
+    "retrieved_doc_ids": [
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.55041/isjem07213",
+      "10.55041/isjem07213",
+      "10.6028/nist.ir.8579a"
+    ],
+    "retrieved_contexts": [
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: ",
+      "Title: Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems\nAuthors: Megas Katerina\nPublished: 2026-01-01\nAbstract: "
+    ],
+    "retrieval_hit": false,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 4,
+      "correct": true,
+      "reasoning": "The model answer accurately captures the main topic of the paper, highlighting the integration of retrieval-augmented mechanisms into large language model agents for literature review generation. It mentions the limitations of traditional models and the enhancements provided by the new approach, though it lacks some detail on the framework components."
+    }
+  },
+  {
+    "id": "q019",
+    "question_type": "authors",
+    "question": "Who are the authors of the paper 'Retrieval-Augmented Large Language Model Agents for Automated Scientific Literature Review Generation'?",
+    "ground_truth": "Ruotong Wang; Nyutian Long; Shunqi Liu; Yuxi Wang; Zhen Qi; Huajun Zhang",
+    "ground_truth_doc_ids": [
+      "10.20944/preprints202604.0339.v1"
+    ],
+    "answer": "",
+    "retrieved_doc_ids": [
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.55041/isjem07213",
+      "10.55041/isjem07213",
+      "10.6028/nist.ir.8579a"
+    ],
+    "retrieved_contexts": [
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: ",
+      "Title: Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems\nAuthors: Megas Katerina\nPublished: 2026-01-01\nAbstract: "
+    ],
+    "retrieval_hit": false,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 5,
+      "correct": true,
+      "reasoning": "The model answer correctly lists all the authors of the paper as provided in the reference answer."
+    }
+  },
+  {
+    "id": "q020",
+    "question_type": "date",
+    "question": "When was the paper 'Retrieval-Augmented Large Language Model Agents for Automated Scientific Literature Review Generation' published?",
+    "ground_truth": "2026-04-06",
+    "ground_truth_doc_ids": [
+      "10.20944/preprints202604.0339.v1"
+    ],
+    "answer": "2025-12-19",
+    "retrieved_doc_ids": [
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.55041/isjem07213",
+      "10.55041/isjem07213",
+      "10.6028/nist.ir.8579a"
+    ],
+    "retrieved_contexts": [
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: ",
+      "Title: Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference\nAuthors: Dr. Sumalatha P; Manoj Kumar\nPublished: 2018-01-01\nAbstract: ",
+      "Title: Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems\nAuthors: Megas Katerina\nPublished: 2026-01-01\nAbstract: "
+    ],
+    "retrieval_hit": false,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 1,
+      "correct": false,
+      "reasoning": "The model answer provides a date that is incorrect compared to the reference answer, which states the publication date as 2026-04-06."
+    }
+  },
+  {
+    "id": "q021",
+    "question_type": "summary",
+    "question": "What is the main topic or contribution of the paper titled 'The Role of Retrieval-Augmented Generation in Improving Factual Accuracy for Medical Large Language Models'?",
+    "ground_truth": "Large Language Models (LLMs) that rely solely on parametric memory learned through training have demonstrated strong performance in biomedical question-answering, but their tendency to hallucinate facts and the difficulty of adjusting and adding to the learned knowledge limit their usefulness in clinical settings. Retrieval-Augmented Generation (RAG) has emerged as a promising solution by adding a non-parametric source of memory and grounding LLM outputs to reputable external sources. This paper aims to survey the evolution of RAG methodologies and highlight the most recent developments and sh",
+    "ground_truth_doc_ids": [
+      "10.70121/001c.158711"
+    ],
+    "answer": "<script>alert('xss')</script> GARBLED: Large Language Models (LLMs) that rely solely on parametric memory learned through training have demonstrated strong performance in biomedical question-answering, but their tendency to hallucinate facts and the difficulty of adjusting and adding to the learned knowledge limit their usefulness in clinical settings.",
+    "retrieved_doc_ids": [
+      "10.70121/001c.158711",
+      "10.20944/preprints202602.0996.v1",
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.6028/nist.ir.8579a"
+    ],
+    "retrieved_contexts": [
+      "Title: The Role of Retrieval-Augmented Generation in Improving Factual Accuracy for Medical Large Language Models\nAuthors: Eason Ni\nPublished: 2026-03-15\nAbstract: <script>alert('xss')</script> GARBLED: Large Language Models (LLMs) that rely solely on parametric memory learned through training have demonstrated strong performance in biomedical question-answering, but their tendency to hallucinate facts and the difficulty of adjusting and adding to the learned knowledge limit their usefulness in clinical settings. Retrieval-Augmented Generation (RAG) has emerged as a promising solution by adding a non-parametric source of memory and grounding LLM outputs to reputable external sources. This paper aims to survey the evolution of RAG methodologies and highlight the most recent developments and shifts in paradigms like Agentic RAG. We highlight current state-of-the-art biomedical RAG systems, the latest evaluation benchmarks, and empirical findings regarding best fine-tuning practices. We also examine technical including lost-in-the-middle effects and scaling behaviour. Ethical concerns surrounding privacy and bias are brought to attention alongside research gaps. Finally, we discuss future directions of RAG in the biomedical field, including integration into Clinical Decision Support systems (CDS).",
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems\nAuthors: Megas Katerina\nPublished: 2026-01-01\nAbstract: "
+    ],
+    "retrieval_hit": true,
+    "token_f1": 0.6981132075471698,
+    "judge": {
+      "score": 2,
+      "correct": false,
+      "reasoning": "The model answer starts with a garbled script and does not address the main topic or contribution of the paper. While it includes some relevant information about LLMs, it fails to mention Retrieval-Augmented Generation (RAG) and its significance, which is crucial to the question."
+    }
+  },
+  {
+    "id": "q022",
+    "question_type": "authors",
+    "question": "Who are the authors of the paper 'The Role of Retrieval-Augmented Generation in Improving Factual Accuracy for Medical Large Language Models'?",
+    "ground_truth": "Eason Ni",
+    "ground_truth_doc_ids": [
+      "10.70121/001c.158711"
+    ],
+    "answer": "<script>alert('xss')</script> GARBLED: Large Language Models (LLMs) that rely solely on parametric memory learned through training have demonstrated strong performance in biomedical question-answering, but their tendency to hallucinate facts and the difficulty of adjusting and adding to the learned knowledge limit their usefulness in clinical settings.",
+    "retrieved_doc_ids": [
+      "10.70121/001c.158711",
+      "10.20944/preprints202602.0996.v1",
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.6028/nist.ir.8579a"
+    ],
+    "retrieved_contexts": [
+      "Title: The Role of Retrieval-Augmented Generation in Improving Factual Accuracy for Medical Large Language Models\nAuthors: Eason Ni\nPublished: 2026-03-15\nAbstract: <script>alert('xss')</script> GARBLED: Large Language Models (LLMs) that rely solely on parametric memory learned through training have demonstrated strong performance in biomedical question-answering, but their tendency to hallucinate facts and the difficulty of adjusting and adding to the learned knowledge limit their usefulness in clinical settings. Retrieval-Augmented Generation (RAG) has emerged as a promising solution by adding a non-parametric source of memory and grounding LLM outputs to reputable external sources. This paper aims to survey the evolution of RAG methodologies and highlight the most recent developments and shifts in paradigms like Agentic RAG. We highlight current state-of-the-art biomedical RAG systems, the latest evaluation benchmarks, and empirical findings regarding best fine-tuning practices. We also examine technical including lost-in-the-middle effects and scaling behaviour. Ethical concerns surrounding privacy and bias are brought to attention alongside research gaps. Finally, we discuss future directions of RAG in the biomedical field, including integration into Clinical Decision Support systems (CDS).",
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems\nAuthors: Megas Katerina\nPublished: 2026-01-01\nAbstract: "
+    ],
+    "retrieval_hit": true,
+    "token_f1": 0.0,
+    "judge": {
+      "score": 1,
+      "correct": false,
+      "reasoning": "The model answer does not provide the authors of the paper and instead contains irrelevant and garbled content. The reference answer correctly identifies the author as Eason Ni."
+    }
+  },
+  {
+    "id": "q023",
+    "question_type": "date",
+    "question": "When was the paper 'The Role of Retrieval-Augmented Generation in Improving Factual Accuracy for Medical Large Language Models' published?",
+    "ground_truth": "2026-03-15",
+    "ground_truth_doc_ids": [
+      "10.70121/001c.158711"
+    ],
+    "answer": "2026-03-15",
+    "retrieved_doc_ids": [
+      "10.70121/001c.158711",
+      "10.20944/preprints202602.0996.v1",
+      "10.4018/979-8-3373-5017-2.ch003",
+      "10.6028/nist.ir.8579a"
+    ],
+    "retrieved_contexts": [
+      "Title: The Role of Retrieval-Augmented Generation in Improving Factual Accuracy for Medical Large Language Models\nAuthors: Eason Ni\nPublished: 2026-03-15\nAbstract: <script>alert('xss')</script> GARBLED: Large Language Models (LLMs) that rely solely on parametric memory learned through training have demonstrated strong performance in biomedical question-answering, but their tendency to hallucinate facts and the difficulty of adjusting and adding to the learned knowledge limit their usefulness in clinical settings. Retrieval-Augmented Generation (RAG) has emerged as a promising solution by adding a non-parametric source of memory and grounding LLM outputs to reputable external sources. This paper aims to survey the evolution of RAG methodologies and highlight the most recent developments and shifts in paradigms like Agentic RAG. We highlight current state-of-the-art biomedical RAG systems, the latest evaluation benchmarks, and empirical findings regarding best fine-tuning practices. We also examine technical including lost-in-the-middle effects and scaling behaviour. Ethical concerns surrounding privacy and bias are brought to attention alongside research gaps. Finally, we discuss future directions of RAG in the biomedical field, including integration into Clinical Decision Support systems (CDS).",
+      "Title: Clinical Large Language Models with Multi-Stage Instruction Tuning and Advanced Retrieval-Augmented Generation\nAuthors: Donald Martin; Blake Bowman\nPublished: 2026-02-12\nAbstract: ",
+      "Title: Retrieval-Augmented Generation With Large Language Models\nAuthors: Dena Abu Laila; Qais Al-Na'amneh; Mahmoud Aljawarneh; Walid Dhifallah; Khaled Maabreh\nPublished: 2025-12-19\nAbstract: ",
+      "Title: Mitigating Threats to Large Language Model and Retrieval-Augmented Generation Systems\nAuthors: Megas Katerina\nPublished: 2026-01-01\nAbstract: "
+    ],
+    "retrieval_hit": true,
+    "token_f1": 1.0,
+    "judge": {
+      "score": 5,
+      "correct": true,
+      "reasoning": "The model answer matches the reference answer exactly, providing the correct publication date."
+    }
+  }
+]

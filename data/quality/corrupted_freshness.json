@@ -1,0 +1,9 @@
+{
+  "latest_published": "2026-04-06",
+  "oldest_published": "2018-01-01",
+  "stale_rows": 6,
+  "total_rows": 24,
+  "stale_ratio": 0.25,
+  "freshness_threshold_days": 180,
+  "is_fresh": true
+}

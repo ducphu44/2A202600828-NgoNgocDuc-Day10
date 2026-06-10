@@ -1,0 +1,39 @@
+{
+  "report_name": "corrupted",
+  "total_rows": 24,
+  "total_checks": 6,
+  "passed": 5,
+  "failed": 1,
+  "checks": {
+    "row_count": {
+      "value": 24,
+      "pass": true,
+      "description": "Dataset phải có ít nhất 5 rows"
+    },
+    "paper_id_not_null": {
+      "value": 0,
+      "pass": true,
+      "description": "Không được có paper_id null"
+    },
+    "paper_id_unique": {
+      "value": 21,
+      "pass": false,
+      "description": "paper_id phải unique, không được trùng"
+    },
+    "title_not_null": {
+      "value": 0,
+      "pass": true,
+      "description": "Không được có title null hoặc rỗng"
+    },
+    "summary_coverage": {
+      "value": "18/24 (75%)",
+      "pass": true,
+      "description": "Ít nhất 50% papers phải có abstract > 50 ký tự"
+    },
+    "freshness": {
+      "value": "18/24 (75%) fresh papers",
+      "pass": true,
+      "description": "Ít nhất 50% papers phải được publish trong 180 ngày qua"
+    }
+  }
+}
